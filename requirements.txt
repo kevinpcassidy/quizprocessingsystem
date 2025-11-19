@@ -1,0 +1,9 @@
+pdf2image
+opencv-python
+pillow
+img2table
+openpyxl
+rapidfuzz
+pytesseract
+numpy
+tk
