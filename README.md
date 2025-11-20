@@ -33,8 +33,7 @@ Write your quiz, using different sections for different topics. Include a score 
    
 8) Afer running, you can download a .csv of your data, sorted the same as your roster and containing all circled scores.
    
-9) *Optional/easy integration: Copy and paste data into a matching roster gradebook on google sheets. Use the scripts at https://github.com/kevinpcassidy/quiz_processing_shortcuts to help with grading. This works particularly well with GradeGrabber: https://gradegrabber.net/
-
+9) *Optional/easy integration: Copy and paste data into a matching roster gradebook on google sheets. Use the scripts at https://github.com/kevinpcassidy/quiz_processing_shortcuts to help with organization and final scores (again, see youtube tutorial above). This works particularly well with GradeGrabber: https://gradegrabber.net/
 
 Advanced Features: 
 You can allow the program to update a running gradebook .csv file. Every time it processes a pdf, it will add to the same gradebook with new topics. 
