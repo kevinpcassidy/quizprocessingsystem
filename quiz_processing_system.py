@@ -795,6 +795,9 @@ class QuizAppGUI:
             if path:
                 file_path_var.set(path)
 
+        #button to allow browsing for csv or excel file
+        ttk.Button(input_frame, text="Browse", command=browse_csv).grid(row=1, column=2, padx=5)
+        
         # Save and Close
         def save_and_close():
             class_name = class_name_var.get().strip()
