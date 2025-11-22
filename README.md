@@ -93,4 +93,3 @@ The program should now start normally. (Note, first run can take a while, like a
 You only need to pre-run Tesseract and Poppler one time.
 After that, you can launch quiz_processing_system.exe normally.
 
-score numbers on the quiz (6 spaces or more with the space key), the program will distinguish multiple/individual circles just fine. 
